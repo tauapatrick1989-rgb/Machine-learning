@@ -10,7 +10,7 @@ Este projeto desenvolve uma esteira completa de Ciência de Dados para classific
 A avaliação sensorial humana é subjetiva e de alto custo. O objetivo deste projeto é prever se um vinho pertence à categoria de **Alta Qualidade** (nota ≥ 7) ou **Baixa/Média Qualidade** (nota < 7), utilizando o *Wine Quality Dataset* (Kaggle).
 
 ### Principais Destaques do Projeto
-- **Tratamento do Desbalanceamento Severo:** Apenas ~13.5% dos registros são da classe positiva (≥7). Empregamos `StratifiedKFold`, ponderação de classes (`class_weight='balanced'`) e otimização focada em **F1-Score** e **PR-AUC**.
+- **Tratamento do Desbalanceamento Severo:** Cerca de 13,9% dos 1.143 registros deste conjunto são da classe positiva (≥7). Empregamos `StratifiedKFold`, ponderação de classes (`class_weight='balanced'`) e otimização focada em **F1-Score** e **PR-AUC**.
 - **Modelagem Comparativa:** Treinamento e avaliação cruzada de 3 algoritmos: Regressão Logística, Random Forest e XGBoost.
 - **Storytelling Enológico:** Interpretação da influência química de cada parâmetro (teor alcoólico, acidez volátil e sulfatos) com impacto direto na linha de produção.
 
