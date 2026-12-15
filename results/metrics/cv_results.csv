@@ -1,0 +1,7 @@
+model,feature_engineering,pr_auc_mean,pr_auc_std,roc_auc_mean,f1_mean,f1_std,precision_mean,recall_mean
+RandomForest,True,0.6931,0.0542,0.9132,0.6102,0.0546,0.5329,0.7233
+RandomForest,False,0.6906,0.0636,0.9123,0.6149,0.0626,0.5355,0.7313
+XGBoost,False,0.6566,0.0635,0.9075,0.6111,0.0432,0.576,0.6588
+XGBoost,True,0.643,0.0685,0.9071,0.6014,0.0567,0.5766,0.6384
+LogisticRegression,False,0.5273,0.0795,0.8768,0.5252,0.0464,0.3883,0.8175
+LogisticRegression,True,0.5264,0.0829,0.8758,0.5145,0.0482,0.3807,0.7986

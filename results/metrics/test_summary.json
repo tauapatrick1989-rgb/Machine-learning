@@ -1,0 +1,23 @@
+{
+  "winner_model": "RandomForest",
+  "feature_engineering": true,
+  "used_calibration": true,
+  "brier_oof_raw": 0.086,
+  "brier_oof_calibrated": 0.0729,
+  "test_metrics": {
+    "threshold": 0.2327,
+    "pr_auc": 0.7365,
+    "roc_auc": 0.8996,
+    "f1": 0.6027,
+    "precision": 0.5366,
+    "recall": 0.6875,
+    "accuracy": 0.8734,
+    "brier_score": 0.071,
+    "confusion_matrix": {
+      "tn": 178,
+      "fp": 19,
+      "fn": 10,
+      "tp": 22
+    }
+  }
+}
